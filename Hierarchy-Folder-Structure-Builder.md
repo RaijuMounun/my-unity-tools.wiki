@@ -4,12 +4,10 @@
 
 Unity projelerinizde tutarlı bir hierarchy ve klasör yapısı oluşturmanızı sağlayan bir editor tool'u. Bu araç, hem sahne hierarchy'si için GameObject yapıları oluşturmanıza hem de proje için klasör yapıları oluşturmanıza olanak tanır.
 
-> **⚠️ Önemli Uyarı:** Bu tool, projenizin yapısında kalıcı değişiklikler yapar. Kullanmadan önce aşağıdaki önlemleri almanız önerilir:
+> **⚠️ Önemli Uyarı:** Bu tool, projenizin yapısında kalıcı değişiklikler yapar. Kullanmadan önce önlem alın:
 > 
-> - Versiyon kontrol sistemi (Git, SVN, vb.) kullanıyorsanız, değişiklikleri commit etmeden önce yapılan değişiklikleri kontrol edin
-> - Önemli projelerinizde kullanmadan önce bir yedek alın veya test projesi üzerinde deneyin
-> - Ekip projelerinde kullanırken, tüm ekip üyelerini yapılacak değişiklikler hakkında bilgilendirin
-> - Folder yapısı oluşturma işlemi geri alınamaz, bu nedenle dikkatli kullanın
+> - Versiyon kontrol sistemi (Git, SVN, vb.) kullanıyorsanız (ki kesinlikle kullanmalısınız), tool'u kullanmadan önce izole bir ortam (yeni bir branch gibi) yarattığınızdan emin olun.
+> - Önemli projelerinizde kullanmadan önce bir yedek alın veya test projesi üzerinde deneyin.
 
 ## İçindekiler
 
@@ -24,8 +22,8 @@ Unity projelerinizde tutarlı bir hierarchy ve klasör yapısı oluşturmanızı
 
 ## Özellikler
 
-- **İki Ayrı Tool**: Hierarchy Builder ve Folder Structure Builder olarak iki ayrı tool ile daha odaklı çalışma imkanı
-- **Önceden Tanımlanmış Şablonlar**: Hızlı başlangıç için hazır hierarchy ve klasör şablonları
+- **İki Ayrı Tool**: Hierarchy Builder ve Folder Structure Builder olarak iki ayrı tool bulunur
+- **Önceden Tanımlanmış Şablonlar**: Hazır hierarchy ve klasör şablonları
 - **Özel Şablonlar**: Kendi hierarchy ve klasör şablonlarınızı oluşturma ve kaydetme
 - **Görsel Önizleme**: Şablonları uygulamadan önce görsel olarak önizleme
 - **Kolay Erişim**: Unity Editor'da Tools menüsü üzerinden kolay erişim
@@ -34,14 +32,14 @@ Unity projelerinizde tutarlı bir hierarchy ve klasör yapısı oluşturmanızı
 
 ### Yöntem 1: Unity Package Olarak İçe Aktarma
 
-1. [Releases](https://github.com/username/my-unity-tools/releases) sayfasından en son "HierarchyFolderStructureBuilder.unitypackage" dosyasını indirin
+1. [Releases](https://github.com/RaijuMounun/my-unity-tools/releases) sayfasından en son "HierarchyFolderStructureBuilder.unitypackage" dosyasını indirin
 2. Unity Editor'da **Assets > Import Package > Custom Package...** seçeneğine tıklayın
 3. İndirdiğiniz UnityPackage dosyasını seçin ve "Import" butonuna tıklayın
 
 ### Yöntem 2: Manuel Kurulum
 
 1. Bu repo'yu klonlayın veya ZIP olarak indirin
-2. `Assets/Editor/HierarchyFolderStructureBuilder` klasörünü Unity projenizin Assets klasörüne kopyalayın
+2. `Editor/HierarchyFolderStructureBuilder` klasörünü Unity projenizin Assets/Editor klasörüne kopyalayın
 
 ## Kullanım
 
@@ -52,8 +50,6 @@ Tool'lara erişmek için Unity Editor'da üst menüden aşağıdaki seçenekleri
 - **Tools > Hierarchy & Folder Structure > Folder Structure Builder**: Sadece Folder Structure Builder'ı açar
 
 ### Hierarchy Builder
-
-![Hierarchy Builder](https://raw.githubusercontent.com/username/my-unity-tools/main/docs/images/hierarchy-builder.png)
 
 #### Hierarchy Yapısı Oluşturma
 
@@ -69,8 +65,6 @@ Tool'lara erişmek için Unity Editor'da üst menüden aşağıdaki seçenekleri
 - **2D Game Setup**: 2D oyunlar için özelleştirilmiş yapı
 
 ### Folder Structure Builder
-
-![Folder Structure Builder](https://raw.githubusercontent.com/username/my-unity-tools/main/docs/images/folder-structure-builder.png)
 
 #### Folder Yapısı Oluşturma
 
@@ -167,9 +161,6 @@ Editor/
 ### Q: Template'lerim nerede saklanıyor?
 A: Oluşturduğunuz tüm template'ler "Assets/Editor/Templates" klasöründe JSON formatında saklanır.
 
-### Q: Önceden tanımlanmış template'leri silebilir miyim?
-A: Hayır, önceden tanımlanmış template'ler silinemez. Ancak kendi oluşturduğunuz template'leri silebilirsiniz.
-
 ### Q: Template'leri güncelleyebilir miyim?
 A: Doğrudan güncelleme özelliği bulunmamaktadır. Template'i güncellemek için yeni bir template oluşturun veya mevcut template'i silin ve yeniden oluşturun.
 
@@ -177,8 +168,8 @@ A: Doğrudan güncelleme özelliği bulunmamaktadır. Template'i güncellemek i�
 A: Evet, hierarchy yapısı oluşturulduktan sonra Ctrl+Z (veya Command+Z) ile geri alabilirsiniz.
 
 ### Q: Oluşturulan klasör yapısını geri alabilir miyim?
-A: Hayır, klasör yapısı oluşturulduktan sonra otomatik olarak geri alma işlemi yapılamaz. Bu nedenle, önemli projelerde kullanmadan önce yedek almanız önerilir.
+A: Hayır, klasör yapısı oluşturulduktan sonra otomatik olarak geri alma işlemi yapılamaz. Bu nedenle, önemli projelerde kullanmadan önce yedek alın.
 
 ---
 
-Bu tool hakkında sorularınız veya geri bildirimleriniz varsa, lütfen [GitHub Issues](https://github.com/username/my-unity-tools/issues) üzerinden iletişime geçin. 
+Bu tool hakkında sorularınız veya geri bildirimleriniz varsa, lütfen [GitHub Issues](https://github.com/RaijuMounun/my-unity-tools/issues) üzerinden iletişime geçin. 
