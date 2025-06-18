@@ -2,13 +2,11 @@
 
 Unity geliştirme sürecimi kolaylaştırmak için ürettiğim çeşitli araçlar koleksiyonum.
 
-![Unity Tools Banner](https://raw.githubusercontent.com/RaijuMounun/my-unity-tools/tree/main/docs/images/banner.png)
 
 ## 🧰 Araçlar
 
 ### [Hierarchy & Folder Structure Builder](https://github.com/RaijuMounun/my-unity-tools/wiki/Hierarchy-Folder-Structure-Builder)
 
-![Hierarchy & Folder Structure Builder Preview](https://raw.githubusercontent.com/RaijuMounun/my-unity-tools/tree/main/docs/images/hierarchy-folder-structure-builder.png)
 
 Unity projelerinizde tutarlı bir hierarchy ve klasör yapısı oluşturmanızı sağlayan bir editor tool'u. Önceden tanımlanmış şablonları kullanabilir veya kendi özel şablonlarınızı oluşturabilirsiniz.
 
