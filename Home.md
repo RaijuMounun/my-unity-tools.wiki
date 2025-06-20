@@ -17,7 +17,7 @@ Unity projelerinizde tutarlı bir hierarchy ve klasör yapısı oluşturmanızı
 
 [Daha fazla bilgi →](https://github.com/RaijuMounun/my-unity-tools/wiki/Hierarchy-Folder-Structure-Builder)
 
-### [AnimatedPanels - Generic Panel Navigation System](https://github.com/RaijuMounun/my-unity-tools/wiki/AnimatedPanels)
+### [AnimatedPanels - Generic Panel Navigation System](https://github.com/RaijuMounun/my-unity-tools/wiki/Animated-Panels-(UI))
 
 Unity'de çoklu panel geçişleri için generic ve yeniden kullanılabilir bir çözüm. DOTween ile smooth animasyonlar sağlar ve event-driven architecture kullanır.
 
