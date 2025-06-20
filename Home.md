@@ -7,7 +7,6 @@ Unity geliştirme sürecimi kolaylaştırmak için ürettiğim çeşitli araçla
 
 ### [Hierarchy & Folder Structure Builder](https://github.com/RaijuMounun/my-unity-tools/wiki/Hierarchy-Folder-Structure-Builder)
 
-
 Unity projelerinizde tutarlı bir hierarchy ve klasör yapısı oluşturmanızı sağlayan bir editor tool'u. Önceden tanımlanmış şablonları kullanabilir veya kendi özel şablonlarınızı oluşturabilirsiniz.
 
 **Özellikler:**
@@ -17,6 +16,21 @@ Unity projelerinizde tutarlı bir hierarchy ve klasör yapısı oluşturmanızı
 - Hızlı şablonlar ile yaygın klasör yapılarını tek tıkla ekleme
 
 [Daha fazla bilgi →](https://github.com/RaijuMounun/my-unity-tools/wiki/Hierarchy-Folder-Structure-Builder)
+
+### [AnimatedPanels - Generic Panel Navigation System](https://github.com/RaijuMounun/my-unity-tools/wiki/AnimatedPanels)
+
+Unity'de çoklu panel geçişleri için generic ve yeniden kullanılabilir bir çözüm. DOTween ile smooth animasyonlar sağlar ve event-driven architecture kullanır.
+
+**Özellikler:**
+- Generic yapı ile herhangi bir UI projesinde kullanılabilir
+- Event-driven architecture ile esnek entegrasyon
+- DOTween ile smooth animasyonlar
+- Loop navigation desteği
+- Direct panel navigation
+- Progress tracking
+- Debug tools ile test araçları
+
+[Daha fazla bilgi →](https://github.com/RaijuMounun/my-unity-tools/wiki/AnimatedPanels)
 
 ## 🚀 Başlangıç
 
@@ -41,6 +55,7 @@ Bu araçları Unity projenize eklemek için yöntemler:
 Her araç için ayrıntılı dokümantasyona wiki sayfalarından ulaşabilirsiniz:
 
 - [Hierarchy & Folder Structure Builder](https://github.com/RaijuMounun/my-unity-tools/wiki/Hierarchy-Folder-Structure-Builder)
+- [AnimatedPanels - Generic Panel Navigation System](https://github.com/RaijuMounun/my-unity-tools/wiki/AnimatedPanels)
 
 ## 🤝 Katkıda Bulunma
 
