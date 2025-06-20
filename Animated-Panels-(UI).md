@@ -2,17 +2,17 @@
 
 Bu sistem, Unity'de çoklu panel geçişleri için generic ve yeniden kullanılabilir bir çözüm sunar. DOTween ile smooth animasyonlar sağlar.
 
-## 🚀 Özellikler
+## Özellikler
 
-- ✅ **Generic Yapı**: Herhangi bir UI projesinde kullanılabilir
-- ✅ **Event-Driven**: UnityEvent sistemi ile esnek entegrasyon
-- ✅ **Smooth Animasyonlar**: DOTween ile profesyonel geçişler
-- ✅ **Loop Navigation**: İsteğe bağlı döngüsel navigasyon
-- ✅ **Direct Navigation**: Belirli panele direkt geçiş
-- ✅ **Progress Tracking**: Panel durumu takibi
-- ✅ **Debug Tools**: Context menu ile test araçları
+- **Generic Yapı**: Herhangi bir UI projesinde kullanılabilir
+- **Event-Driven**: UnityEvent sistemi ile esnek entegrasyon
+- **Smooth Animasyonlar**: DOTween ile profesyonel geçişler
+- **Loop Navigation**: İsteğe bağlı döngüsel navigasyon
+- **Direct Navigation**: Belirli panele direkt geçiş
+- **Progress Tracking**: Panel durumu takibi
+- **Debug Tools**: Context menu ile test araçları
 
-## 📋 Kurulum
+## Kurulum
 
 ### 1. Script Ekleme
 
@@ -33,7 +33,7 @@ public class YourScript : MonoBehaviour
 - **Loop Navigation**: Son panelden sonra ilk panele dönüş
 - **Allow Back On First Panel**: İlk panelde geri tuşu çalışsın mı?
 
-## 🎯 Temel Kullanım
+## Temel Kullanım
 
 ### Basit Navigasyon
 
@@ -70,7 +70,7 @@ panelController.onNextRequested.AddListener(() => {
 });
 ```
 
-## 📊 Properties
+## Properties
 
 ```csharp
 int currentIndex = panelController.CurrentIndex;        // Mevcut panel
@@ -80,7 +80,7 @@ bool isFirst = panelController.IsOnFirstPanel;         // İlk panelde mi?
 bool isLast = panelController.IsOnLastPanel;           // Son panelde mi?
 ```
 
-## 🎨 Event Listesi
+## Event Listesi
 
 | Event                  | Açıklama                                   | Parametre        |
 | ---------------------- | ------------------------------------------ | ---------------- |
@@ -92,7 +92,7 @@ bool isLast = panelController.IsOnLastPanel;           // Son panelde mi?
 | `onTransitionStart`    | Animasyon başladığında                     | -                |
 | `onTransitionComplete` | Animasyon bittiğinde                       | -                |
 
-## 🔧 Gelişmiş Kullanım
+## Gelişmiş Kullanım
 
 ### Buton Durumu Yönetimi
 
@@ -126,7 +126,7 @@ panelController.onTransitionComplete.AddListener(() => {
 });
 ```
 
-## 🎮 Örnek Senaryolar
+## Örnek Senaryolar
 
 ### Karakter Oluşturma
 
@@ -157,7 +157,7 @@ panelController.onPanelChanged.AddListener((index) => {
 });
 ```
 
-## 🐛 Debug Araçları
+## Debug Araçları
 
 Inspector'da sağ tık → Context Menu:
 
@@ -165,14 +165,14 @@ Inspector'da sağ tık → Context Menu:
 - **Go Next**: Test için ileri git
 - **Go Back**: Test için geri git
 
-## 📝 Notlar
+## Notlar
 
 - Panellerin `RectTransform` bileşeni olmalı
 - Panel genişlikleri eşit olmalı (farklıysa animasyon bozulabilir)
 - Event'ler null-safe, boş bırakılabilir
 - Namespace `CharacterCreation` kullanılıyor
 
-## 🔄 Yeniden Kullanım
+## Yeniden Kullanım
 
 Bu sistemi başka projelerde kullanmak için:
 
