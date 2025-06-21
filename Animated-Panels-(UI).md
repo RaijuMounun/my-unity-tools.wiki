@@ -67,7 +67,7 @@ panelController.GoToPanel(2);
 panelController.ResetToFirst();
 ```
 
-## 🎨 Event Sistemi
+## Event Sistemi
 
 ### Event Listesi
 
